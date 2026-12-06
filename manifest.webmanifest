@@ -1,0 +1,10 @@
+{
+  "name": "MANGADA UM BUTON",
+  "short_name": "MANGADA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2f3",
+  "theme_color": "#51152f",
+  "description": "Sistem Pembelajaran Interaktif UM Buton",
+  "icons": []
+}
